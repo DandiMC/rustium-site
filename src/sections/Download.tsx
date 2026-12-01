@@ -40,9 +40,19 @@ export function Download() {
 
                 <div className="mt-8 flex flex-col items-start gap-3">
                   <Button size="lg" href={href} className="w-full sm:w-auto">
-                    {installer ? `${t.download.buttonPrefix} ${installer.name}` : t.download.releaseNotes}
+                    {installer ? (
+                      <>
+                        <span className="sm:hidden">{t.download.buttonPrefix}</span>
+                        <span className="hidden sm:inline">{`${t.download.buttonPrefix} ${installer.name}`}</span>
+                      </>
+                    ) : (
+                      t.download.releaseNotes
+                    )}
                     <ArrowRight />
                   </Button>
+                  {installer && (
+                    <p className="break-all font-mono text-[11px] leading-relaxed text-faint sm:hidden">{installer.name}</p>
+                  )}
                   <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
                     <a
                       href={release.htmlUrl}

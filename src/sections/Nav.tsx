@@ -41,7 +41,7 @@ export function Nav() {
         )}
       >
         <Logo />
-        <ul className="hidden items-center gap-1 md:flex">
+        <ul className="hidden items-center gap-1 lg:flex">
           {t.nav.links.map((link) => (
             <li key={link.href}>
               <a
@@ -53,7 +53,7 @@ export function Nav() {
             </li>
           ))}
         </ul>
-        <div className="hidden items-center gap-2 md:flex">
+        <div className="hidden items-center gap-2 lg:flex">
           <LanguagePicker className="mr-1" />
           <Button variant="ghost" href={t.footer.socials[0].href} className="h-9 px-3 text-[14px]">
             {t.nav.github}
@@ -67,7 +67,7 @@ export function Nav() {
           aria-label={open ? t.nav.menuClose : t.nav.menuOpen}
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
-          className="grid size-9 place-items-center rounded-[10px] text-fg transition-colors hover:bg-white/[0.06] md:hidden"
+          className="grid size-9 place-items-center rounded-[10px] text-fg transition-colors hover:bg-white/[0.06] lg:hidden"
         >
           {open ? <X className="size-5" /> : <Menu className="size-5" />}
         </button>
@@ -81,7 +81,7 @@ export function Nav() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.25 }}
-            className="depth absolute inset-x-4 top-[76px] rounded-card bg-surface p-3 shadow-glow md:hidden"
+            className="depth absolute inset-x-4 top-[76px] rounded-card bg-surface p-3 shadow-glow lg:hidden"
           >
             <ul className="flex flex-col">
               {t.nav.links.map((link) => (

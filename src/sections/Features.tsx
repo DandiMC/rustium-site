@@ -32,7 +32,7 @@ export function Features() {
                 <article className="depth group relative flex h-full flex-col overflow-hidden rounded-card bg-surface shadow-glow transition-colors duration-300 hover:[--depth-edge:rgb(255_255_255/0.22)]">
                   <div className="relative flex-1 overflow-hidden">{Visual && <Visual />}</div>
                   {/* Fixed height so dividers line up across a row regardless of copy length. */}
-                  <div className="relative h-[96px] border-t border-line px-6 pt-4">
+                  <div className="relative min-h-[96px] border-t border-line px-6 pt-4">
                     <h3 className="text-[16px] font-extrabold tracking-tight">{item.title}</h3>
                     <p className="mt-1 line-clamp-2 text-[14px] leading-snug text-muted">{item.description}</p>
                   </div>
