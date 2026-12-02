@@ -283,7 +283,7 @@ export const es = {
           { label: 'Aviso de marcas', href: `${brand.repo}#license` },
           { label: 'Licencias de las fuentes', href: `${brand.repo}/blob/master/assets/fonts/OFL.txt` },
           { label: 'Capturas', href: `${brand.repo}/tree/master/docs/screenshots` },
-          { label: 'DandiMC', href: 'https://github.com/DandiMC' },
+          { label: 'DandiMC', href: 'https://dandimc.github.io/' },
         ],
       },
     ],

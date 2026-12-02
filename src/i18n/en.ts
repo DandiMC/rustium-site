@@ -281,7 +281,7 @@ export const en: Dict = {
           { label: 'Trademark notice', href: `${brand.repo}#license` },
           { label: 'Font licences', href: `${brand.repo}/blob/master/assets/fonts/OFL.txt` },
           { label: 'Screenshots', href: `${brand.repo}/tree/master/docs/screenshots` },
-          { label: 'DandiMC', href: 'https://github.com/DandiMC' },
+          { label: 'DandiMC', href: 'https://dandimc.github.io/' },
         ],
       },
     ],
