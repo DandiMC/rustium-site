@@ -1,4 +1,5 @@
 import { brand } from '../content'
+import { asset } from '../lib/asset'
 import { cx } from '../lib/cx'
 
 // The launcher's own wordmark: RUSTIUM, with "RubyDung RS" underneath.
@@ -6,9 +7,9 @@ export function LogoMark({ className }: { className?: string }) {
   return (
     <span
       aria-hidden
-      className={cx('relative grid size-8 shrink-0 place-items-center rounded-[10px] bg-accent/15', className)}
+      className={cx('relative grid size-8 shrink-0 place-items-center', className)}
     >
-      <span className="size-3.5 rounded-[4px] bg-[linear-gradient(150deg,#ff6fae,#ff1f6f)] shadow-[0_0_14px_rgb(255_46_126/0.6)]" />
+      <img src={asset('rustium-icon.png')} alt="" className="size-8 rounded-[10px]" />
     </span>
   )
 }
