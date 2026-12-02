@@ -6,7 +6,7 @@ export const es = {
   meta: {
     title: 'Rustium — Minecraft como empezó, en Rust',
     description:
-      'Launcher y port a Rust de las primeras builds de Minecraft: quince builds desde rd-131655 hasta Classic 0.0.12a. Sin Java y sin cuenta.',
+      'Launcher y port a Rust de las primeras builds de Minecraft: {n} builds, de rd-131655 a la {last}. Sin Java y sin cuenta.',
   },
   nav: {
     links: [
@@ -28,7 +28,7 @@ export const es = {
     highlight: 'cuenta',
     titleC: '',
     description:
-      'Quince builds, desde la Cave game tech test hasta Classic 0.0.12a, portadas a Rust. Un instalador, nada descargado de Mojang y tus mundos guardados donde tú decidas.',
+      '{n} builds, desde la Cave game tech test hasta la {last}, portadas a Rust. Un instalador, nada descargado de Mojang y tus mundos guardados donde tú decidas.',
     primary: 'Descargar para Windows',
     secondary: 'Ver las builds',
     facts: ['Windows 10/11 de 64 bits', 'Apache 2.0'],
@@ -37,58 +37,50 @@ export const es = {
     windowMeta: 'Windows · x86_64',
   },
   strip: {
-    caption: 'Quince builds en el selector, todas jugables hoy',
+    caption: '{n} builds en el selector, todas jugables hoy',
   },
   builds: {
-    eyebrow: 'Las quince builds',
-    title: 'De la Cave game tech test a Classic 0.0.12a',
+    eyebrow: 'Las {n} builds',
+    title: 'De la Cave game tech test a la {last}',
     description:
       'Cada build tiene su propio ejecutable compilado dentro del instalador, así que un mundo de rd-132211 nunca se abre con los ids de otra familia.',
-    items: [
-      {
-        id: 'rd-131655',
-        tag: 'Reconstruida',
-        note: 'La Cave game tech test: hierba aterronada, roca y cuevas enormes. Sin inventario ni edición de bloques.',
-      },
-      {
-        id: 'rd-132211',
-        tag: 'Original',
-        note: 'El mundo RubyDung: hierba, piedra y el resaltado que pulsa sobre el bloque que miras.',
-      },
-      { id: 'rd-132328', tag: 'Original', note: 'El primer mob: zombis con la skin de Steve.' },
-      { id: 'rd-20090515', tag: 'Original', note: 'Partículas, más bloques y el cubo de bloque en la esquina.' },
-      { id: 'rd-160052', tag: 'Original', note: 'El mismo motor, una build anterior.' },
-      { id: 'rd-161348', tag: 'Original', note: 'La última pre-clásica; su jar es el mismo que el de rd-20090515.' },
-      {
-        id: 'mc-161607',
-        tag: 'Reconstruida',
-        note: 'La primera Minecraft anónima: Escape libera el ratón y no hay número de versión en pantalla.',
-      },
-      { id: 'mc-161616', tag: 'Reconstruida', note: 'La Y invierte el eje del ratón.' },
-      { id: 'mc-161625', tag: 'Reconstruida', note: 'Arreglos de textura y del ratón invertido.' },
-      { id: 'mc-161648', tag: 'Reconstruida', note: 'Arreglo del mouse-look; la última sin número de versión.' },
-      {
-        id: 'c0.0.3a',
-        tag: 'Reconstruida',
-        note: 'Vuelven las cuevas, a 1024×768, antes del modo construcción y del contador de FPS.',
-      },
-      {
-        id: 'c0.0.9a',
-        tag: 'Reconstruida',
-        note: 'Modo construcción con el overlay blanco en todas las caras, contador de FPS, 640×480 y Escape para salir.',
-      },
-      { id: 'c0.0.10a', tag: 'Reconstruida', note: 'Como la 0.0.9a, pero Escape solo libera el ratón.' },
-      {
-        id: 'c0.0.11a',
-        tag: 'Original',
-        note: 'La primera Classic que se conserva: terreno NoiseMap con cuevas, HUD de FPS y chunks, y modo pintura con clic derecho.',
-      },
-      {
-        id: 'c0.0.12a',
-        tag: 'Original',
-        note: 'Agua, lava y bedrock: océano alrededor de las islas, lagos de lava y las teclas 7, 8 y 9 para colocar agua, lava y bedrock.',
-      },
-    ],
+    tags: {
+      original: 'Original',
+      rebuilt: 'Reconstruida',
+    },
+    genericNote: 'Está en el selector de Rustium: arranca y se juega en el port, todavía sin nota redactada.',
+    notes: {
+      'rd-131655':
+        'La Cave game tech test: hierba aterronada, roca y cuevas enormes. Sin inventario ni edición de bloques.',
+      'rd-132211':
+        'El mundo RubyDung: hierba, piedra y el resaltado que pulsa sobre el bloque que miras.',
+      'rd-132328':
+        'El primer mob: zombis con la skin de Steve.',
+      'rd-20090515':
+        'Partículas, más bloques y el cubo de bloque en la esquina.',
+      'rd-160052':
+        'El mismo motor, una build anterior.',
+      'rd-161348':
+        'La última pre-clásica; su jar es el mismo que el de rd-20090515.',
+      'mc-161607':
+        'La primera Minecraft anónima: Escape libera el ratón y no hay número de versión en pantalla.',
+      'mc-161616':
+        'La Y invierte el eje del ratón.',
+      'mc-161625':
+        'Arreglos de textura y del ratón invertido.',
+      'mc-161648':
+        'Arreglo del mouse-look; la última sin número de versión.',
+      'c0.0.3a':
+        'Vuelven las cuevas, a 1024×768, antes del modo construcción y del contador de FPS.',
+      'c0.0.9a':
+        'Modo construcción con el overlay blanco en todas las caras, contador de FPS, 640×480 y Escape para salir.',
+      'c0.0.10a':
+        'Como la 0.0.9a, pero Escape solo libera el ratón.',
+      'c0.0.11a':
+        'La primera Classic que se conserva: terreno NoiseMap con cuevas, HUD de FPS y chunks, y modo pintura con clic derecho.',
+      'c0.0.12a':
+        'Agua, lava y bedrock: océano alrededor de las islas, lagos de lava y las teclas 7, 8 y 9 para colocar agua, lava y bedrock.',
+    },
   },
   features: {
     eyebrow: 'Qué trae',
@@ -148,7 +140,7 @@ export const es = {
       {
         title: 'Elige la build',
         description:
-          'El selector que está sobre el botón Jugar arranca cualquiera de las quince, de la Cave game a Classic 0.0.12a.',
+          'El selector que está sobre el botón Jugar arranca cualquiera de las {n}, de la Cave game a la {last}.',
       },
       {
         title: 'Juega y guarda',
@@ -189,8 +181,8 @@ export const es = {
     ],
   },
   metrics: {
+    buildsLabel: 'builds jugables',
     before: [
-      { value: 15, suffix: '', label: 'builds jugables' },
       { value: 5, suffix: '', label: 'idiomas' },
     ],
     sizeLabel: 'el instalador completo',

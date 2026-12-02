@@ -5,7 +5,7 @@ export const fr: Dict = {
   meta: {
     title: 'Rustium — Minecraft tel qu’il a commencé, en Rust',
     description:
-      'Launcher et portage en Rust des premières versions de Minecraft : quinze builds, de rd-131655 à Classic 0.0.12a. Sans Java et sans compte.',
+      'Launcher et portage en Rust des premières versions de Minecraft : {n} builds, de rd-131655 à {last}. Sans Java et sans compte.',
   },
   nav: {
     links: [
@@ -27,7 +27,7 @@ export const fr: Dict = {
     highlight: 'compte',
     titleC: '',
     description:
-      'Quinze builds, de la Cave game tech test à Classic 0.0.12a, portées en Rust. Un seul installateur, rien de téléchargé chez Mojang et vos mondes rangés où vous voulez.',
+      '{n} builds, de la Cave game tech test à {last}, portées en Rust. Un seul installateur, rien de téléchargé chez Mojang et vos mondes rangés où vous voulez.',
     primary: 'Télécharger pour Windows',
     secondary: 'Voir les builds',
     facts: ['Windows 10/11 64 bits', 'Apache 2.0'],
@@ -36,58 +36,50 @@ export const fr: Dict = {
     windowMeta: 'Windows · x86_64',
   },
   strip: {
-    caption: 'Quinze builds dans le sélecteur, toutes jouables aujourd’hui',
+    caption: '{n} builds dans le sélecteur, toutes jouables aujourd’hui',
   },
   builds: {
-    eyebrow: 'Les quinze builds',
-    title: 'De la Cave game tech test à Classic 0.0.12a',
+    eyebrow: 'Les {n} builds',
+    title: 'De la Cave game tech test à {last}',
     description:
       'Chaque build a son propre exécutable compilé dans l’installateur : un monde créé en rd-132211 ne s’ouvre jamais avec les ids d’une autre famille.',
-    items: [
-      {
-        id: 'rd-131655',
-        tag: 'Reconstruite',
-        note: 'La Cave game tech test : terre herbeuse, roche et cavernes immenses. Sans inventaire ni édition de blocs.',
-      },
-      {
-        id: 'rd-132211',
-        tag: 'Originale',
-        note: 'Le monde RubyDung : herbe, pierre et le contour qui pulse sur le bloc visé.',
-      },
-      { id: 'rd-132328', tag: 'Originale', note: 'Le premier mob : des zombies avec la skin de Steve.' },
-      { id: 'rd-20090515', tag: 'Originale', note: 'Particules, plus de blocs et le cube de bloc dans le coin.' },
-      { id: 'rd-160052', tag: 'Originale', note: 'Le même moteur, une build plus ancienne.' },
-      { id: 'rd-161348', tag: 'Originale', note: 'La dernière pré-classique ; son jar est le même que celui de rd-20090515.' },
-      {
-        id: 'mc-161607',
-        tag: 'Reconstruite',
-        note: 'Le premier Minecraft anonyme : Échap libère la souris et aucun numéro de version ne s’affiche.',
-      },
-      { id: 'mc-161616', tag: 'Reconstruite', note: 'La touche Y inverse l’axe de la souris.' },
-      { id: 'mc-161625', tag: 'Reconstruite', note: 'Corrections de texture et de la souris inversée.' },
-      { id: 'mc-161648', tag: 'Reconstruite', note: 'Correction du mouse-look ; la dernière sans numéro de version.' },
-      {
-        id: 'c0.0.3a',
-        tag: 'Reconstruite',
-        note: 'Les cavernes reviennent, en 1024×768, avant le mode construction et le compteur de FPS.',
-      },
-      {
-        id: 'c0.0.9a',
-        tag: 'Reconstruite',
-        note: 'Mode construction avec l’overlay blanc sur toutes les faces, compteur de FPS, 640×480 et Échap pour quitter.',
-      },
-      { id: 'c0.0.10a', tag: 'Reconstruite', note: 'Comme la 0.0.9a, mais Échap ne fait que libérer la souris.' },
-      {
-        id: 'c0.0.11a',
-        tag: 'Originale',
-        note: 'La première Classic conservée : terrain NoiseMap avec cavernes, HUD de FPS et de chunks, et mode peinture au clic droit.',
-      },
-      {
-        id: 'c0.0.12a',
-        tag: 'Originale',
-        note: 'Eau, lave et bedrock : océan autour des îles, lacs de lave et les touches 7, 8 et 9 pour poser eau, lave et bedrock.',
-      },
-    ],
+    tags: {
+      original: 'Originale',
+      rebuilt: 'Reconstruite',
+    },
+    genericNote: 'Elle est dans le sélecteur de Rustium : elle démarre et se joue dans le port, sans fiche rédigée pour l’instant.',
+    notes: {
+      'rd-131655':
+        'La Cave game tech test : terre herbeuse, roche et cavernes immenses. Sans inventaire ni édition de blocs.',
+      'rd-132211':
+        'Le monde RubyDung : herbe, pierre et le contour qui pulse sur le bloc visé.',
+      'rd-132328':
+        'Le premier mob : des zombies avec la skin de Steve.',
+      'rd-20090515':
+        'Particules, plus de blocs et le cube de bloc dans le coin.',
+      'rd-160052':
+        'Le même moteur, une build plus ancienne.',
+      'rd-161348':
+        'La dernière pré-classique ; son jar est le même que celui de rd-20090515.',
+      'mc-161607':
+        'Le premier Minecraft anonyme : Échap libère la souris et aucun numéro de version ne s’affiche.',
+      'mc-161616':
+        'La touche Y inverse l’axe de la souris.',
+      'mc-161625':
+        'Corrections de texture et de la souris inversée.',
+      'mc-161648':
+        'Correction du mouse-look ; la dernière sans numéro de version.',
+      'c0.0.3a':
+        'Les cavernes reviennent, en 1024×768, avant le mode construction et le compteur de FPS.',
+      'c0.0.9a':
+        'Mode construction avec l’overlay blanc sur toutes les faces, compteur de FPS, 640×480 et Échap pour quitter.',
+      'c0.0.10a':
+        'Comme la 0.0.9a, mais Échap ne fait que libérer la souris.',
+      'c0.0.11a':
+        'La première Classic conservée : terrain NoiseMap avec cavernes, HUD de FPS et de chunks, et mode peinture au clic droit.',
+      'c0.0.12a':
+        'Eau, lave et bedrock : océan autour des îles, lacs de lave et les touches 7, 8 et 9 pour poser eau, lave et bedrock.',
+    },
   },
   features: {
     eyebrow: 'Ce qu’il contient',
@@ -147,7 +139,7 @@ export const fr: Dict = {
       {
         title: 'Choisissez une build',
         description:
-          'Le sélecteur au-dessus du bouton Jouer lance n’importe laquelle des quinze, de la Cave game à Classic 0.0.12a.',
+          'Le sélecteur au-dessus du bouton Jouer lance n’importe laquelle des {n}, de la Cave game à {last}.',
       },
       {
         title: 'Jouez et sauvegardez',
@@ -187,8 +179,8 @@ export const fr: Dict = {
     ],
   },
   metrics: {
+    buildsLabel: 'builds jouables',
     before: [
-      { value: 15, suffix: '', label: 'builds jouables' },
       { value: 5, suffix: '', label: 'langues' },
     ],
     sizeLabel: 'l’installateur complet',

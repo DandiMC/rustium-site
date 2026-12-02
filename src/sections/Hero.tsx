@@ -7,7 +7,10 @@ import { Container } from '../components/Container'
 import { shots } from '../content'
 import { useLocale } from '../i18n'
 import { asset } from '../lib/asset'
+import { buildVars } from '../lib/builds'
+import { fill } from '../lib/fill'
 import { formatBytes } from '../lib/release'
+import { useBuilds } from '../lib/useBuilds'
 import { useLatestRelease } from '../lib/useLatestRelease'
 
 const ease = [0.22, 1, 0.36, 1] as const
@@ -15,6 +18,7 @@ const ease = [0.22, 1, 0.36, 1] as const
 export function Hero() {
   const { t, intl } = useLocale()
   const release = useLatestRelease()
+  const builds = useBuilds()
   const downloadHref = release.installer?.url ?? release.htmlUrl
   const size = release.installer ? formatBytes(release.installer.size, intl) : '—'
 
@@ -56,7 +60,7 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.2, ease }}
             className="mt-6 max-w-xl text-pretty text-[17px] leading-relaxed text-muted sm:text-[19px]"
           >
-            {t.hero.description}
+            {fill(t.hero.description, buildVars(builds))}
           </motion.p>
 
           <motion.div

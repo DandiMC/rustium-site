@@ -8,6 +8,7 @@ import { SectionHeading } from '../components/SectionHeading'
 import { useLocale, useT } from '../i18n'
 import { cx } from '../lib/cx'
 import { formatBytes } from '../lib/release'
+import { useBuilds } from '../lib/useBuilds'
 import { useLatestRelease } from '../lib/useLatestRelease'
 
 const visuals: Record<string, () => ReactElement> = {
@@ -119,11 +120,18 @@ function WorldsVisual() {
 }
 
 function AnyBuildVisual() {
-  const t = useT()
+  const builds = useBuilds()
+  // A fixed 3×3 grid: the first builds plus the Classic the copy names, so the
+  // highlight never falls out of the slice now that the list is long.
+  const highlight = builds.filter((build) => build.id === 'c0.0.12a')
+  const visible = [
+    ...builds.filter((build) => build.id !== 'c0.0.12a').slice(0, 9 - highlight.length),
+    ...highlight,
+  ]
   return (
     <div className="absolute inset-0 flex items-center justify-center p-6">
       <div className="grid grid-cols-3 gap-1.5">
-        {t.builds.items.map((build) => (
+        {visible.map((build) => (
           <span
             key={build.id}
             className={cx(

@@ -5,7 +5,7 @@ export const en: Dict = {
   meta: {
     title: 'Rustium — Minecraft as it began, in Rust',
     description:
-      'Launcher and Rust port of the first Minecraft builds: fifteen builds from rd-131655 to Classic 0.0.12a. No Java, no account.',
+      'Launcher and Rust port of the first Minecraft builds: {n} builds, from rd-131655 to {last}. No Java, no account.',
   },
   nav: {
     links: [
@@ -27,7 +27,7 @@ export const en: Dict = {
     highlight: 'account',
     titleC: '',
     description:
-      'Fifteen builds, from the Cave game tech test to Classic 0.0.12a, ported to Rust. One installer, nothing downloaded from Mojang, and your worlds stored wherever you choose.',
+      '{n} builds, from the Cave game tech test to {last}, ported to Rust. One installer, nothing downloaded from Mojang, and your worlds stored wherever you choose.',
     primary: 'Download for Windows',
     secondary: 'See the builds',
     facts: ['64-bit Windows 10/11', 'Apache 2.0'],
@@ -36,58 +36,50 @@ export const en: Dict = {
     windowMeta: 'Windows · x86_64',
   },
   strip: {
-    caption: 'Fifteen builds in the selector, all playable today',
+    caption: '{n} builds in the selector, all playable today',
   },
   builds: {
-    eyebrow: 'The fifteen builds',
-    title: 'From the Cave game tech test to Classic 0.0.12a',
+    eyebrow: 'The {n} builds',
+    title: 'From the Cave game tech test to {last}',
     description:
       'Every build ships its own executable inside the installer, so a world made in rd-132211 never opens with another family’s block ids.',
-    items: [
-      {
-        id: 'rd-131655',
-        tag: 'Rebuilt',
-        note: 'The Cave game tech test: grassy dirt, rock and huge caves. No inventory, no block editing.',
-      },
-      {
-        id: 'rd-132211',
-        tag: 'Original',
-        note: 'The RubyDung world: grass, stone and the pulsing outline on the block you look at.',
-      },
-      { id: 'rd-132328', tag: 'Original', note: 'The first mob: zombies wearing Steve’s skin.' },
-      { id: 'rd-20090515', tag: 'Original', note: 'Particles, more blocks and the block cube in the corner.' },
-      { id: 'rd-160052', tag: 'Original', note: 'The same engine, an earlier build.' },
-      { id: 'rd-161348', tag: 'Original', note: 'The last pre-classic; its jar is the same one rd-20090515 uses.' },
-      {
-        id: 'mc-161607',
-        tag: 'Rebuilt',
-        note: 'The first anonymous Minecraft: Escape frees the mouse and no version number is shown.',
-      },
-      { id: 'mc-161616', tag: 'Rebuilt', note: 'The Y key inverts the mouse axis.' },
-      { id: 'mc-161625', tag: 'Rebuilt', note: 'Texture and inverted-mouse fixes.' },
-      { id: 'mc-161648', tag: 'Rebuilt', note: 'A mouse-look fix; the last build without a version number.' },
-      {
-        id: 'c0.0.3a',
-        tag: 'Rebuilt',
-        note: 'Caves are back, at 1024×768, before build mode and the FPS counter.',
-      },
-      {
-        id: 'c0.0.9a',
-        tag: 'Rebuilt',
-        note: 'Build mode with the white overlay on every face, an FPS counter, 640×480 and Escape to quit.',
-      },
-      { id: 'c0.0.10a', tag: 'Rebuilt', note: 'Like 0.0.9a, but Escape only frees the mouse.' },
-      {
-        id: 'c0.0.11a',
-        tag: 'Original',
-        note: 'The first Classic that survives: NoiseMap terrain with caves, an FPS and chunk HUD, and paint mode on right click.',
-      },
-      {
-        id: 'c0.0.12a',
-        tag: 'Original',
-        note: 'Water, lava and bedrock: ocean around the islands, lava lakes, and the 7, 8 and 9 keys to place water, lava and bedrock.',
-      },
-    ],
+    tags: {
+      original: 'Original',
+      rebuilt: 'Rebuilt',
+    },
+    genericNote: 'It ships in the Rustium selector: it starts and plays in the port, with no write-up yet.',
+    notes: {
+      'rd-131655':
+        'The Cave game tech test: grassy dirt, rock and huge caves. No inventory, no block editing.',
+      'rd-132211':
+        'The RubyDung world: grass, stone and the pulsing outline on the block you look at.',
+      'rd-132328':
+        'The first mob: zombies wearing Steve’s skin.',
+      'rd-20090515':
+        'Particles, more blocks and the block cube in the corner.',
+      'rd-160052':
+        'The same engine, an earlier build.',
+      'rd-161348':
+        'The last pre-classic; its jar is the same one rd-20090515 uses.',
+      'mc-161607':
+        'The first anonymous Minecraft: Escape frees the mouse and no version number is shown.',
+      'mc-161616':
+        'The Y key inverts the mouse axis.',
+      'mc-161625':
+        'Texture and inverted-mouse fixes.',
+      'mc-161648':
+        'A mouse-look fix; the last build without a version number.',
+      'c0.0.3a':
+        'Caves are back, at 1024×768, before build mode and the FPS counter.',
+      'c0.0.9a':
+        'Build mode with the white overlay on every face, an FPS counter, 640×480 and Escape to quit.',
+      'c0.0.10a':
+        'Like 0.0.9a, but Escape only frees the mouse.',
+      'c0.0.11a':
+        'The first Classic that survives: NoiseMap terrain with caves, an FPS and chunk HUD, and paint mode on right click.',
+      'c0.0.12a':
+        'Water, lava and bedrock: ocean around the islands, lava lakes, and the 7, 8 and 9 keys to place water, lava and bedrock.',
+    },
   },
   features: {
     eyebrow: 'What you get',
@@ -147,7 +139,7 @@ export const en: Dict = {
       {
         title: 'Pick a build',
         description:
-          'The selector above the Play button starts any of the fifteen, from the Cave game to Classic 0.0.12a.',
+          'The selector above the Play button starts any of the {n}, from the Cave game to {last}.',
       },
       {
         title: 'Play and save',
@@ -187,8 +179,8 @@ export const en: Dict = {
     ],
   },
   metrics: {
+    buildsLabel: 'playable builds',
     before: [
-      { value: 15, suffix: '', label: 'playable builds' },
       { value: 5, suffix: '', label: 'languages' },
     ],
     sizeLabel: 'the full installer',

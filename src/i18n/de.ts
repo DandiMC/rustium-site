@@ -5,7 +5,7 @@ export const de: Dict = {
   meta: {
     title: 'Rustium — Minecraft, wie es begann, in Rust',
     description:
-      'Launcher und Rust-Port der ersten Minecraft-Builds: fünfzehn Builds von rd-131655 bis Classic 0.0.12a. Ohne Java und ohne Konto.',
+      'Launcher und Rust-Port der ersten Minecraft-Builds: {n} Builds, von rd-131655 bis {last}. Ohne Java und ohne Konto.',
   },
   nav: {
     links: [
@@ -27,7 +27,7 @@ export const de: Dict = {
     highlight: 'Konto',
     titleC: '',
     description:
-      'Fünfzehn Builds, vom Cave game tech test bis Classic 0.0.12a, nach Rust portiert. Ein Installer, nichts von Mojang heruntergeladen und deine Welten liegen, wo du willst.',
+      '{n} Builds, vom Cave game tech test bis {last}, nach Rust portiert. Ein Installer, nichts von Mojang heruntergeladen und deine Welten liegen, wo du willst.',
     primary: 'Für Windows herunterladen',
     secondary: 'Die Builds ansehen',
     facts: ['Windows 10/11, 64 Bit', 'Apache 2.0'],
@@ -36,58 +36,50 @@ export const de: Dict = {
     windowMeta: 'Windows · x86_64',
   },
   strip: {
-    caption: 'Fünfzehn Builds in der Auswahl, heute alle spielbar',
+    caption: '{n} Builds in der Auswahl, heute alle spielbar',
   },
   builds: {
-    eyebrow: 'Die fünfzehn Builds',
-    title: 'Vom Cave game tech test bis Classic 0.0.12a',
+    eyebrow: 'Die {n} Builds',
+    title: 'Vom Cave game tech test bis {last}',
     description:
       'Jeder Build bringt seine eigene ausführbare Datei im Installer mit, daher öffnet sich eine Welt aus rd-132211 nie mit den Block-IDs einer anderen Familie.',
-    items: [
-      {
-        id: 'rd-131655',
-        tag: 'Nachgebaut',
-        note: 'Der Cave game tech test: bewachsene Erde, Fels und riesige Höhlen. Ohne Inventar und ohne Blockbearbeitung.',
-      },
-      {
-        id: 'rd-132211',
-        tag: 'Original',
-        note: 'Die RubyDung-Welt: Gras, Stein und der pulsierende Rahmen um den Block, den du ansiehst.',
-      },
-      { id: 'rd-132328', tag: 'Original', note: 'Der erste Mob: Zombies mit Steves Skin.' },
-      { id: 'rd-20090515', tag: 'Original', note: 'Partikel, mehr Blöcke und der Blockwürfel in der Ecke.' },
-      { id: 'rd-160052', tag: 'Original', note: 'Dieselbe Engine, ein älterer Build.' },
-      { id: 'rd-161348', tag: 'Original', note: 'Der letzte Pre-Classic; sein Jar ist dasselbe wie bei rd-20090515.' },
-      {
-        id: 'mc-161607',
-        tag: 'Nachgebaut',
-        note: 'Das erste anonyme Minecraft: Escape gibt die Maus frei, eine Versionsnummer steht nicht auf dem Bildschirm.',
-      },
-      { id: 'mc-161616', tag: 'Nachgebaut', note: 'Die Y-Taste dreht die Mausachse um.' },
-      { id: 'mc-161625', tag: 'Nachgebaut', note: 'Korrekturen an Texturen und der umgekehrten Maus.' },
-      { id: 'mc-161648', tag: 'Nachgebaut', note: 'Ein Mouse-Look-Fix; der letzte Build ohne Versionsnummer.' },
-      {
-        id: 'c0.0.3a',
-        tag: 'Nachgebaut',
-        note: 'Die Höhlen sind zurück, in 1024×768, vor dem Baumodus und dem FPS-Zähler.',
-      },
-      {
-        id: 'c0.0.9a',
-        tag: 'Nachgebaut',
-        note: 'Baumodus mit weißem Overlay auf allen Seiten, FPS-Zähler, 640×480 und Escape zum Beenden.',
-      },
-      { id: 'c0.0.10a', tag: 'Nachgebaut', note: 'Wie 0.0.9a, aber Escape gibt nur die Maus frei.' },
-      {
-        id: 'c0.0.11a',
-        tag: 'Original',
-        note: 'Die erste erhaltene Classic: NoiseMap-Gelände mit Höhlen, FPS- und Chunk-HUD sowie Farbmodus per Rechtsklick.',
-      },
-      {
-        id: 'c0.0.12a',
-        tag: 'Original',
-        note: 'Wasser, Lava und Bedrock: Ozean um die Inseln, Lavaseen und die Tasten 7, 8 und 9 für Wasser, Lava und Bedrock.',
-      },
-    ],
+    tags: {
+      original: 'Original',
+      rebuilt: 'Nachgebaut',
+    },
+    genericNote: 'Steckt in der Rustium-Auswahl: startet und läuft im Port, bisher ohne Beschreibung.',
+    notes: {
+      'rd-131655':
+        'Der Cave game tech test: bewachsene Erde, Fels und riesige Höhlen. Ohne Inventar und ohne Blockbearbeitung.',
+      'rd-132211':
+        'Die RubyDung-Welt: Gras, Stein und der pulsierende Rahmen um den Block, den du ansiehst.',
+      'rd-132328':
+        'Der erste Mob: Zombies mit Steves Skin.',
+      'rd-20090515':
+        'Partikel, mehr Blöcke und der Blockwürfel in der Ecke.',
+      'rd-160052':
+        'Dieselbe Engine, ein älterer Build.',
+      'rd-161348':
+        'Der letzte Pre-Classic; sein Jar ist dasselbe wie bei rd-20090515.',
+      'mc-161607':
+        'Das erste anonyme Minecraft: Escape gibt die Maus frei, eine Versionsnummer steht nicht auf dem Bildschirm.',
+      'mc-161616':
+        'Die Y-Taste dreht die Mausachse um.',
+      'mc-161625':
+        'Korrekturen an Texturen und der umgekehrten Maus.',
+      'mc-161648':
+        'Ein Mouse-Look-Fix; der letzte Build ohne Versionsnummer.',
+      'c0.0.3a':
+        'Die Höhlen sind zurück, in 1024×768, vor dem Baumodus und dem FPS-Zähler.',
+      'c0.0.9a':
+        'Baumodus mit weißem Overlay auf allen Seiten, FPS-Zähler, 640×480 und Escape zum Beenden.',
+      'c0.0.10a':
+        'Wie 0.0.9a, aber Escape gibt nur die Maus frei.',
+      'c0.0.11a':
+        'Die erste erhaltene Classic: NoiseMap-Gelände mit Höhlen, FPS- und Chunk-HUD sowie Farbmodus per Rechtsklick.',
+      'c0.0.12a':
+        'Wasser, Lava und Bedrock: Ozean um die Inseln, Lavaseen und die Tasten 7, 8 und 9 für Wasser, Lava und Bedrock.',
+    },
   },
   features: {
     eyebrow: 'Was drin ist',
@@ -147,7 +139,7 @@ export const de: Dict = {
       {
         title: 'Build auswählen',
         description:
-          'Die Auswahl über der Schaltfläche Jugar startet jede der fünfzehn, vom Cave game bis Classic 0.0.12a.',
+          'Die Auswahl über der Schaltfläche Jugar startet jede der {n}, vom Cave game bis {last}.',
       },
       {
         title: 'Spielen und speichern',
@@ -187,8 +179,8 @@ export const de: Dict = {
     ],
   },
   metrics: {
+    buildsLabel: 'spielbare Builds',
     before: [
-      { value: 15, suffix: '', label: 'spielbare Builds' },
       { value: 5, suffix: '', label: 'Sprachen' },
     ],
     sizeLabel: 'der komplette Installer',

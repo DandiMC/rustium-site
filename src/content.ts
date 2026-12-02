@@ -17,17 +17,6 @@ export const brand = {
   sha256: 'd978b78c06602c99758aaac0cedfc9f5b90bca27ccac5d5fc9a05552cd632257',
 }
 
-// Builds whose original jar still exists; the rest were rebuilt from 0.0.11a.
-export const originalBuilds = new Set([
-  'rd-132211',
-  'rd-132328',
-  'rd-20090515',
-  'rd-160052',
-  'rd-161348',
-  'c0.0.11a',
-  'c0.0.12a',
-])
-
 // Screenshots live in public/shots; paths are resolved against the deploy base.
 export const shots = {
   launcher: 'shots/launcher.png',

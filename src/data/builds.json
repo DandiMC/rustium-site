@@ -1,0 +1,206 @@
+{
+  "source": "https://github.com/DandiMC/Rustium/blob/master/docs/COMPARACION.md",
+  "fetchedAt": "2026-12-02T10:38:55.975Z",
+  "builds": [
+    {
+      "id": "rd-131655",
+      "mark": "VÍDEO",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "rd-132211",
+      "mark": "JAR",
+      "kind": "original"
+    },
+    {
+      "id": "rd-132328",
+      "mark": "JAR",
+      "kind": "original"
+    },
+    {
+      "id": "rd-20090515",
+      "mark": "JAR",
+      "kind": "original"
+    },
+    {
+      "id": "rd-160052",
+      "mark": "JAR",
+      "kind": "original"
+    },
+    {
+      "id": "rd-161348",
+      "mark": "JAR",
+      "kind": "original"
+    },
+    {
+      "id": "mc-161607",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "mc-161616",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "mc-161625",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "mc-161648",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.3a",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.9a",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.10a",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.11a",
+      "mark": "JAR",
+      "kind": "original"
+    },
+    {
+      "id": "c0.0.12a",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.12a_01",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.12a_02",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.12a_03",
+      "mark": "JAR",
+      "kind": "original"
+    },
+    {
+      "id": "c0.0.13a",
+      "mark": "DEV",
+      "kind": "original"
+    },
+    {
+      "id": "c0.0.13a_03",
+      "mark": "JAR",
+      "kind": "original"
+    },
+    {
+      "id": "c0.0.14a",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.14a_08",
+      "mark": "DEV",
+      "kind": "original"
+    },
+    {
+      "id": "c0.0.15a",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.15a_01",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.15a_02",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.16a",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.16a_02",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.17a",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.18a",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.18a_02",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.19a",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.19a_06",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.20a",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.20a_02",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.21a",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.22a",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "c0.0.23a",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "0.24_SURVIVAL_TEST",
+      "mark": "REC",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "0.27_SURVIVAL_TEST",
+      "mark": "—",
+      "kind": "rebuilt"
+    },
+    {
+      "id": "0.25_SURVIVAL_TEST",
+      "mark": "REC",
+      "kind": "rebuilt"
+    }
+  ]
+}

@@ -5,7 +5,7 @@ export const pt: Dict = {
   meta: {
     title: 'Rustium — Minecraft como começou, em Rust',
     description:
-      'Launcher e porte para Rust das primeiras builds do Minecraft: quinze builds, de rd-131655 até a Classic 0.0.12a. Sem Java e sem conta.',
+      'Launcher e porte para Rust das primeiras builds do Minecraft: {n} builds, de rd-131655 até a {last}. Sem Java e sem conta.',
   },
   nav: {
     links: [
@@ -27,7 +27,7 @@ export const pt: Dict = {
     highlight: 'conta',
     titleC: '',
     description:
-      'Quinze builds, da Cave game tech test até a Classic 0.0.12a, portadas para Rust. Um instalador, nada baixado da Mojang e seus mundos guardados onde você quiser.',
+      '{n} builds, da Cave game tech test até a {last}, portadas para Rust. Um instalador, nada baixado da Mojang e seus mundos guardados onde você quiser.',
     primary: 'Baixar para Windows',
     secondary: 'Ver as builds',
     facts: ['Windows 10/11 de 64 bits', 'Apache 2.0'],
@@ -36,58 +36,50 @@ export const pt: Dict = {
     windowMeta: 'Windows · x86_64',
   },
   strip: {
-    caption: 'Quinze builds no seletor, todas jogáveis hoje',
+    caption: '{n} builds no seletor, todas jogáveis hoje',
   },
   builds: {
-    eyebrow: 'As quinze builds',
-    title: 'Da Cave game tech test à Classic 0.0.12a',
+    eyebrow: 'As {n} builds',
+    title: 'Da Cave game tech test à {last}',
     description:
       'Cada build tem seu próprio executável compilado dentro do instalador, então um mundo de rd-132211 nunca abre com os ids de outra família.',
-    items: [
-      {
-        id: 'rd-131655',
-        tag: 'Reconstruída',
-        note: 'A Cave game tech test: terra com grama, rocha e cavernas enormes. Sem inventário nem edição de blocos.',
-      },
-      {
-        id: 'rd-132211',
-        tag: 'Original',
-        note: 'O mundo RubyDung: grama, pedra e o contorno que pulsa no bloco que você olha.',
-      },
-      { id: 'rd-132328', tag: 'Original', note: 'O primeiro mob: zumbis com a skin do Steve.' },
-      { id: 'rd-20090515', tag: 'Original', note: 'Partículas, mais blocos e o cubo de bloco no canto.' },
-      { id: 'rd-160052', tag: 'Original', note: 'O mesmo motor, uma build anterior.' },
-      { id: 'rd-161348', tag: 'Original', note: 'A última pré-clássica; seu jar é o mesmo usado por rd-20090515.' },
-      {
-        id: 'mc-161607',
-        tag: 'Reconstruída',
-        note: 'O primeiro Minecraft anônimo: Escape libera o mouse e não há número de versão na tela.',
-      },
-      { id: 'mc-161616', tag: 'Reconstruída', note: 'A tecla Y inverte o eixo do mouse.' },
-      { id: 'mc-161625', tag: 'Reconstruída', note: 'Correções de textura e do mouse invertido.' },
-      { id: 'mc-161648', tag: 'Reconstruída', note: 'Correção do mouse-look; a última sem número de versão.' },
-      {
-        id: 'c0.0.3a',
-        tag: 'Reconstruída',
-        note: 'As cavernas voltam, em 1024×768, antes do modo de construção e do contador de FPS.',
-      },
-      {
-        id: 'c0.0.9a',
-        tag: 'Reconstruída',
-        note: 'Modo de construção com a sobreposição branca em todas as faces, contador de FPS, 640×480 e Escape para sair.',
-      },
-      { id: 'c0.0.10a', tag: 'Reconstruída', note: 'Como a 0.0.9a, mas Escape só libera o mouse.' },
-      {
-        id: 'c0.0.11a',
-        tag: 'Original',
-        note: 'A primeira Classic preservada: terreno NoiseMap com cavernas, HUD de FPS e chunks, e modo pintura com o botão direito.',
-      },
-      {
-        id: 'c0.0.12a',
-        tag: 'Original',
-        note: 'Água, lava e bedrock: oceano ao redor das ilhas, lagos de lava e as teclas 7, 8 e 9 para colocar água, lava e bedrock.',
-      },
-    ],
+    tags: {
+      original: 'Original',
+      rebuilt: 'Reconstruída',
+    },
+    genericNote: 'Está no seletor do Rustium: inicia e roda no port, ainda sem descrição escrita.',
+    notes: {
+      'rd-131655':
+        'A Cave game tech test: terra com grama, rocha e cavernas enormes. Sem inventário nem edição de blocos.',
+      'rd-132211':
+        'O mundo RubyDung: grama, pedra e o contorno que pulsa no bloco que você olha.',
+      'rd-132328':
+        'O primeiro mob: zumbis com a skin do Steve.',
+      'rd-20090515':
+        'Partículas, mais blocos e o cubo de bloco no canto.',
+      'rd-160052':
+        'O mesmo motor, uma build anterior.',
+      'rd-161348':
+        'A última pré-clássica; seu jar é o mesmo usado por rd-20090515.',
+      'mc-161607':
+        'O primeiro Minecraft anônimo: Escape libera o mouse e não há número de versão na tela.',
+      'mc-161616':
+        'A tecla Y inverte o eixo do mouse.',
+      'mc-161625':
+        'Correções de textura e do mouse invertido.',
+      'mc-161648':
+        'Correção do mouse-look; a última sem número de versão.',
+      'c0.0.3a':
+        'As cavernas voltam, em 1024×768, antes do modo de construção e do contador de FPS.',
+      'c0.0.9a':
+        'Modo de construção com a sobreposição branca em todas as faces, contador de FPS, 640×480 e Escape para sair.',
+      'c0.0.10a':
+        'Como a 0.0.9a, mas Escape só libera o mouse.',
+      'c0.0.11a':
+        'A primeira Classic preservada: terreno NoiseMap com cavernas, HUD de FPS e chunks, e modo pintura com o botão direito.',
+      'c0.0.12a':
+        'Água, lava e bedrock: oceano ao redor das ilhas, lagos de lava e as teclas 7, 8 e 9 para colocar água, lava e bedrock.',
+    },
   },
   features: {
     eyebrow: 'O que vem',
@@ -147,7 +139,7 @@ export const pt: Dict = {
       {
         title: 'Escolha a build',
         description:
-          'O seletor acima do botão Jogar inicia qualquer uma das quinze, da Cave game à Classic 0.0.12a.',
+          'O seletor acima do botão Jogar inicia qualquer uma das {n}, da Cave game até a {last}.',
       },
       {
         title: 'Jogue e salve',
@@ -187,8 +179,8 @@ export const pt: Dict = {
     ],
   },
   metrics: {
+    buildsLabel: 'builds jogáveis',
     before: [
-      { value: 15, suffix: '', label: 'builds jogáveis' },
       { value: 5, suffix: '', label: 'idiomas' },
     ],
     sizeLabel: 'o instalador completo',

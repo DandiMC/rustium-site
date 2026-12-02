@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Container } from '../components/Container'
 import { Reveal } from '../components/Reveal'
 import { useLocale, useT } from '../i18n'
+import { useBuilds } from '../lib/useBuilds'
 import { useLatestRelease } from '../lib/useLatestRelease'
 
 function CountUp({ value, decimals = 0, suffix = '' }: { value: number; decimals?: number; suffix?: string }) {
@@ -35,9 +36,11 @@ type Tile = { value: number; suffix?: string; decimals?: number; label: string }
 export function Metrics() {
   const t = useT()
   const release = useLatestRelease()
+  const builds = useBuilds()
   const sizeMb = release.installer ? Math.round((release.installer.size / 1024 / 1024) * 10) / 10 : 0
 
   const tiles: Tile[] = [
+    { value: builds.length, label: t.metrics.buildsLabel },
     ...t.metrics.before,
     { value: sizeMb, decimals: 1, suffix: ' MB', label: t.metrics.sizeLabel },
     ...t.metrics.after,

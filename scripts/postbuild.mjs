@@ -9,6 +9,8 @@
 import { writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 
+import { fetchBuildsDoc, readSnapshot } from './builds.mjs'
+
 const dist = fileURLToPath(new URL('../dist', import.meta.url))
 const REPO = 'DandiMC/Rustium'
 const ENDPOINT = `https://api.github.com/repos/${REPO}/releases/latest`
@@ -50,6 +52,20 @@ async function writeReleaseSnapshot() {
   return version
 }
 
+// The build list works like the release: parsed from the launcher's own table
+// at deploy time, so a build added there shows up without anyone editing the
+// site. The committed snapshot covers a deploy without network.
+async function writeBuilds() {
+  try {
+    const doc = await fetchBuildsDoc()
+    writeFileSync(`${dist}/builds.json`, JSON.stringify(doc))
+    console.log(`builds.json: ${doc.builds.length} builds`)
+  } catch (error) {
+    writeFileSync(`${dist}/builds.json`, JSON.stringify(readSnapshot()))
+    console.warn(`builds.json: skipped (${error.message}); shipped the committed snapshot`)
+  }
+}
+
 try {
   const version = await writeReleaseSnapshot()
   console.log(`release-fallback.json: snapshot of v${version}`)
@@ -58,3 +74,5 @@ try {
   // still falls back to the last release this browser saw.
   console.warn(`release-fallback.json: skipped (${error.message})`)
 }
+
+await writeBuilds()

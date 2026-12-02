@@ -6,10 +6,15 @@ import { Container } from '../components/Container'
 import { Reveal } from '../components/Reveal'
 import { SectionHeading } from '../components/SectionHeading'
 import { useT } from '../i18n'
+import { buildVars } from '../lib/builds'
 import { cx } from '../lib/cx'
+import { fill } from '../lib/fill'
+import { useBuilds } from '../lib/useBuilds'
 
 export function Faq() {
   const t = useT()
+  const builds = useBuilds()
+  const vars = buildVars(builds)
   const [open, setOpen] = useState<number | null>(0)
 
   return (
@@ -48,7 +53,7 @@ export function Faq() {
                         transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
                         className="overflow-hidden"
                       >
-                        <p className="px-6 pb-6 text-[15px] leading-relaxed text-muted">{item.a}</p>
+                        <p className="px-6 pb-6 text-[15px] leading-relaxed text-muted">{fill(item.a, vars)}</p>
                       </motion.div>
                     )}
                   </AnimatePresence>

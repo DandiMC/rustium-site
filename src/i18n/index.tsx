@@ -5,6 +5,9 @@ import { en } from './en'
 import { es, type Dict } from './es'
 import { fr } from './fr'
 import { pt } from './pt'
+import { buildVars } from '../lib/builds'
+import { fill } from '../lib/fill'
+import { useBuilds } from '../lib/useBuilds'
 
 // The languages the launcher itself ships (EN, ES, PT, FR, DE), in its order.
 export const locales = ['en', 'es', 'pt', 'fr', 'de'] as const
@@ -52,13 +55,18 @@ const LocaleContext = createContext<LocaleContextValue>({
 
 export function LocaleProvider({ children }: { children: ReactNode }) {
   const [locale, setLocaleState] = useState<Locale>(detectLocale)
+  // The description names a build count, so it follows the launcher's list.
+  const builds = useBuilds()
 
   useEffect(() => {
+    const dict = dictionaries[locale]
     const info = localeInfo[locale]
     document.documentElement.lang = info.htmlLang
-    document.title = dictionaries[locale].meta.title
-    document.querySelector('meta[name="description"]')?.setAttribute('content', dictionaries[locale].meta.description)
-  }, [locale])
+    document.title = dict.meta.title
+    document
+      .querySelector('meta[name="description"]')
+      ?.setAttribute('content', fill(dict.meta.description, buildVars(builds)))
+  }, [locale, builds])
 
   const setLocale = useCallback((next: Locale) => {
     setLocaleState(next)

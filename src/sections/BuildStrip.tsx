@@ -1,18 +1,22 @@
 import { Container } from '../components/Container'
 import { Reveal } from '../components/Reveal'
 import { useT } from '../i18n'
+import { buildVars } from '../lib/builds'
+import { fill } from '../lib/fill'
+import { useBuilds } from '../lib/useBuilds'
 
 // The build selector of the launcher, scrolling: every build its own exe.
 export function BuildStrip() {
   const t = useT()
-  const ids = t.builds.items.map((build) => build.id)
+  const builds = useBuilds()
+  const ids = builds.map((build) => build.id)
   const doubled = [...ids, ...ids]
 
   return (
     <section className="py-12">
       <Container>
         <Reveal>
-          <p className="text-center text-[13px] text-faint">{t.strip.caption}</p>
+          <p className="text-center text-[13px] text-faint">{fill(t.strip.caption, buildVars(builds))}</p>
         </Reveal>
         <div className="relative mt-6 overflow-hidden [mask-image:linear-gradient(to_right,transparent,#000_12%,#000_88%,transparent)]">
           <ul className="flex w-max animate-marquee items-center gap-3 pr-3 hover:[animation-play-state:paused]">
