@@ -21,7 +21,7 @@ export const de: Dict = {
     language: 'Sprache',
   },
   hero: {
-    badge: 'enthält Classic 0.0.12a',
+    badge: '{n} Builds in einem Installer',
     titleA: 'Das originale Minecraft,',
     titleB: 'ohne Java und ohne ',
     highlight: 'Konto',
@@ -78,7 +78,7 @@ export const de: Dict = {
       'c0.0.11a':
         'Die erste erhaltene Classic: NoiseMap-Gelände mit Höhlen, FPS- und Chunk-HUD sowie Farbmodus per Rechtsklick.',
       'c0.0.12a':
-        'Wasser, Lava und Bedrock: Ozean um die Inseln, Lavaseen und die Tasten 7, 8 und 9 für Wasser, Lava und Bedrock.',
+        'Wasser, Lava und Bedrock: Ozean um die Inseln, Lavaseen, Schwimmen und der dünne orange Dunst unter Lava.',
     },
   },
   features: {
@@ -144,7 +144,7 @@ export const de: Dict = {
       {
         title: 'Spielen und speichern',
         description:
-          'Jede Instanz merkt sich ihre Welt, ihren Ordner und die ursprüngliche Fenstergröße. In 0.0.12a setzen 7, 8 und 9 Wasser, Lava und Bedrock.',
+          'Jede Instanz merkt sich ihre Welt, ihren Ordner und ihre ursprüngliche Fenstergröße, und der Launcher hält für jede eine level.dat bereit.',
       },
     ],
   },
@@ -192,8 +192,7 @@ export const de: Dict = {
       'Ein Installer für Windows 64 Bit. Er läuft über die vorige Version, behält deine Welten und braucht keinen Administrator.',
     buttonPrefix: 'Herunterladen',
     platform: 'Windows 10/11 · x86_64',
-    shaLabel: 'SHA-256',
-    note: 'Diese Werte kommen aus der neuesten GitHub-Release, nichts ist fest eingetragen: eine neue Version zu veröffentlichen genügt. Der Launcher lädt nur .exe-Dateien mit size und sha256-Digest und prüft den Hash, bevor er etwas ausführt.',
+    totalLabel: 'Downloads insgesamt',
     releaseNotes: 'Versionshinweise',
     allReleases: { label: 'Alle Versionen', href: brand.releases },
     facts: { version: 'Version', size: 'Größe', published: 'Veröffentlicht', platform: 'Plattform' },
@@ -220,7 +219,7 @@ export const de: Dict = {
       },
       {
         q: 'Was heißt „nachgebaut“?',
-        a: 'Dass ihr Jar nie archiviert wurde. Die vier mc-, c0.0.3a, c0.0.9a, c0.0.10a und rd-131655 wurden aus dem Code von c0.0.11a und den Angaben des Minecraft Wiki nachgebaut, mit Texturen und Schrift der 0.0.11a. rd-131655 nutzt dieselben RubyDung-Texturen wie rd-132211.',
+        a: 'Dass ihr Jar nie archiviert wurde. Sie werden aus dem Code von c0.0.11a und dem, was das Minecraft Wiki für jede dokumentiert, rekonstruiert – mit den Texturen und der Schrift von 0.0.11a, wenn kein eigenes Jar vorliegt. rd-131655 nutzt dieselben RubyDung-Texturen wie rd-132211.',
       },
       {
         q: 'Läuft es unter Linux oder macOS?',
@@ -238,7 +237,7 @@ export const de: Dict = {
   },
   footer: {
     blurb:
-      'Launcher und Rust-Port der ersten Minecraft-Builds: sechs Pre-Classic, die vier privaten Classic-Builds und die ersten fünf öffentlichen Classic-Builds.',
+      'Launcher und Rust-Port der frühen Minecraft-Builds, vom Cave game tech test bis zu den Survival-Tests.',
     columns: [
       {
         title: 'Projekt',

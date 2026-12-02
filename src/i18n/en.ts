@@ -21,7 +21,7 @@ export const en: Dict = {
     language: 'Language',
   },
   hero: {
-    badge: 'includes Classic 0.0.12a',
+    badge: '{n} builds in one installer',
     titleA: 'The original Minecraft,',
     titleB: 'no Java and no ',
     highlight: 'account',
@@ -78,7 +78,7 @@ export const en: Dict = {
       'c0.0.11a':
         'The first Classic that survives: NoiseMap terrain with caves, an FPS and chunk HUD, and paint mode on right click.',
       'c0.0.12a':
-        'Water, lava and bedrock: ocean around the islands, lava lakes, and the 7, 8 and 9 keys to place water, lava and bedrock.',
+        'Water, lava and bedrock: ocean around the islands, lava lakes, swimming and the thin orange mist under lava.',
     },
   },
   features: {
@@ -144,7 +144,7 @@ export const en: Dict = {
       {
         title: 'Play and save',
         description:
-          'Each instance remembers its world, its folder and its original window size. In 0.0.12a, 7, 8 and 9 place water, lava and bedrock.',
+          'Each instance remembers its world, its folder and its original window size, and the launcher keeps a level.dat for each one.',
       },
     ],
   },
@@ -192,8 +192,7 @@ export const en: Dict = {
       'One installer for 64-bit Windows. It runs over the previous version, keeps your worlds and asks for no administrator.',
     buttonPrefix: 'Download',
     platform: 'Windows 10/11 · x86_64',
-    shaLabel: 'SHA-256',
-    note: 'These numbers come from the latest GitHub release, with nothing hard-coded: publishing a new version is enough for the site to show it. The launcher only downloads the .exe files that carry their size and sha256 digest, and checks the hash before running anything.',
+    totalLabel: 'Downloads in total',
     releaseNotes: 'Release notes',
     allReleases: { label: 'All versions', href: brand.releases },
     facts: { version: 'Version', size: 'Size', published: 'Published', platform: 'Platform' },
@@ -220,7 +219,7 @@ export const en: Dict = {
       },
       {
         q: 'What does a “rebuilt” build mean?',
-        a: 'That its jar was never archived. The four mc- builds, c0.0.3a, c0.0.9a, c0.0.10a and rd-131655 were rebuilt from the c0.0.11a code and from what the Minecraft Wiki documents for each one, with the 0.0.11a textures and font. rd-131655 uses the same RubyDung textures as rd-132211.',
+        a: 'That its jar was never archived. They are rebuilt from c0.0.11a’s code and what the Minecraft Wiki documents for each one, using 0.0.11a’s textures and font when there is no jar of its own. rd-131655 uses the same RubyDung textures as rd-132211.',
       },
       {
         q: 'Does it run on Linux or macOS?',
@@ -238,7 +237,7 @@ export const en: Dict = {
   },
   footer: {
     blurb:
-      'Launcher and Rust port of the first Minecraft builds: six pre-classic, the four private Classic builds and the first five public Classic ones.',
+      'Launcher and Rust port of the early Minecraft builds, from the Cave game tech test to the survival tests.',
     columns: [
       {
         title: 'Project',

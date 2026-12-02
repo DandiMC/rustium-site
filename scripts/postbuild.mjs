@@ -14,15 +14,19 @@ import { fetchBuildsDoc, readSnapshot } from './builds.mjs'
 const dist = fileURLToPath(new URL('../dist', import.meta.url))
 const REPO = 'DandiMC/Rustium'
 const ENDPOINT = `https://api.github.com/repos/${REPO}/releases/latest`
+const LIST_ENDPOINT = `https://api.github.com/repos/${REPO}/releases`
 
 writeFileSync(`${dist}/.nojekyll`, '')
 
-async function writeReleaseSnapshot() {
+// Actions passes its token in, which lifts the 60-calls-per-hour limit.
+function githubHeaders() {
   const headers = { accept: 'application/vnd.github+json' }
-  // Actions passes its token in, which lifts the 60-calls-per-hour limit.
   if (process.env.GITHUB_TOKEN) headers.authorization = `Bearer ${process.env.GITHUB_TOKEN}`
+  return headers
+}
 
-  const response = await fetch(ENDPOINT, { headers })
+async function writeReleaseSnapshot() {
+  const response = await fetch(ENDPOINT, { headers: githubHeaders() })
   if (!response.ok) throw new Error(`GitHub answered ${response.status}`)
 
   const data = await response.json()
@@ -52,6 +56,29 @@ async function writeReleaseSnapshot() {
   return version
 }
 
+// Total downloads across every release, so the counter on the page does not
+// have to guess when GitHub is unreachable.
+async function writeDownloadsSnapshot() {
+  const response = await fetch(`${LIST_ENDPOINT}?per_page=100`, { headers: githubHeaders() })
+  if (!response.ok) throw new Error(`GitHub answered ${response.status}`)
+
+  const releases = await response.json()
+  if (!Array.isArray(releases)) throw new Error('GitHub returned no release list')
+
+  const total = releases.reduce(
+    (sum, release) =>
+      sum +
+      (Array.isArray(release.assets) ? release.assets : []).reduce(
+        (assets, item) => assets + (Number(item.download_count) || 0),
+        0,
+      ),
+    0,
+  )
+
+  writeFileSync(`${dist}/downloads.json`, JSON.stringify({ total }))
+  return total
+}
+
 // The build list works like the release: parsed from the launcher's own table
 // at deploy time, so a build added there shows up without anyone editing the
 // site. The committed snapshot covers a deploy without network.
@@ -73,6 +100,13 @@ try {
   // A network problem must not fail a deploy: without the snapshot the page
   // still falls back to the last release this browser saw.
   console.warn(`release-fallback.json: skipped (${error.message})`)
+}
+
+try {
+  const total = await writeDownloadsSnapshot()
+  console.log(`downloads.json: ${total} downloads`)
+} catch (error) {
+  console.warn(`downloads.json: skipped (${error.message})`)
 }
 
 await writeBuilds()

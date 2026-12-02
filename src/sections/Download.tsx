@@ -1,4 +1,4 @@
-import { ArrowRight, ShieldCheck } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 
 import { Aurora } from '../components/Aurora'
 import { Button } from '../components/Button'
@@ -6,11 +6,13 @@ import { Container } from '../components/Container'
 import { Reveal } from '../components/Reveal'
 import { useLocale } from '../i18n'
 import { formatBytes, formatDate } from '../lib/release'
+import { useTotalDownloads } from '../lib/useDownloads'
 import { useLatestRelease } from '../lib/useLatestRelease'
 
 export function Download() {
   const { t, intl } = useLocale()
   const release = useLatestRelease()
+  const downloads = useTotalDownloads()
   const installer = release.installer
   const href = installer?.url ?? release.htmlUrl
 
@@ -79,14 +81,12 @@ export function Download() {
                     </div>
                   ))}
                 </dl>
-                <div className="mt-5 border-t border-line pt-4">
-                  <p className="text-[12px] text-faint">{t.download.shaLabel}</p>
-                  <p className="mt-1 break-all font-mono text-[11px] leading-relaxed text-muted">{installer?.sha256 ?? '—'}</p>
+                <div className="mt-5 flex items-baseline justify-between gap-4 border-t border-line pt-4">
+                  <p className="text-[12px] text-faint">{t.download.totalLabel}</p>
+                  <p className="text-[15px] font-bold tabular-nums">
+                    {downloads === null ? '—' : downloads.toLocaleString(intl)}
+                  </p>
                 </div>
-                <p className="mt-4 flex items-start gap-2 text-[12px] leading-relaxed text-muted">
-                  <ShieldCheck className="mt-0.5 size-4 shrink-0 text-accent-2" />
-                  {t.download.note}
-                </p>
                 {release.degraded && (
                   <p className="mt-3 rounded-[8px] bg-accent-3/10 px-3 py-2 text-[11px] leading-relaxed text-accent-3">
                     {t.download.unavailable}

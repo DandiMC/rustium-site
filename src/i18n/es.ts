@@ -22,7 +22,7 @@ export const es = {
     language: 'Idioma',
   },
   hero: {
-    badge: 'incluye Classic 0.0.12a',
+    badge: '{n} builds en un instalador',
     titleA: 'El Minecraft original,',
     titleB: 'sin Java y sin ',
     highlight: 'cuenta',
@@ -79,7 +79,7 @@ export const es = {
       'c0.0.11a':
         'La primera Classic que se conserva: terreno NoiseMap con cuevas, HUD de FPS y chunks, y modo pintura con clic derecho.',
       'c0.0.12a':
-        'Agua, lava y bedrock: océano alrededor de las islas, lagos de lava y las teclas 7, 8 y 9 para colocar agua, lava y bedrock.',
+        'Agua, lava y bedrock: océano alrededor de las islas, lagos de lava, natación y la niebla naranja bajo la lava.',
     },
   },
   features: {
@@ -145,7 +145,7 @@ export const es = {
       {
         title: 'Juega y guarda',
         description:
-          'Cada instancia recuerda su mundo, su carpeta y su tamaño de ventana original. En la 0.0.12a, 7, 8 y 9 colocan agua, lava y bedrock.',
+          'Cada instancia recuerda su mundo, su carpeta y su tamaño de ventana original, y el launcher guarda el level.dat de cada una.',
       },
     ],
   },
@@ -194,8 +194,7 @@ export const es = {
       'Instalador único para Windows de 64 bits. Se ejecuta encima de la versión anterior, conserva tus mundos y no pide administrador.',
     buttonPrefix: 'Descargar',
     platform: 'Windows 10/11 · x86_64',
-    shaLabel: 'SHA-256',
-    note: 'Estos datos salen de la última release de GitHub, sin copias fijas: publicar una versión nueva basta para que la web la muestre. El launcher solo descarga los .exe que traen su size y su digest sha256, y comprueba el hash antes de ejecutar nada.',
+    totalLabel: 'Descargas en total',
     releaseNotes: 'Notas de la versión',
     allReleases: { label: 'Todas las versiones', href: brand.releases },
     facts: { version: 'Versión', size: 'Tamaño', published: 'Publicada', platform: 'Plataforma' },
@@ -222,7 +221,7 @@ export const es = {
       },
       {
         q: '¿Qué significa que una build sea «reconstruida»?',
-        a: 'Que su jar nunca se archivó. Las cuatro mc-, c0.0.3a, c0.0.9a, c0.0.10a y rd-131655 se reconstruyeron a partir del código de c0.0.11a y de lo que documenta la Minecraft Wiki para cada una, con las texturas y la fuente de la 0.0.11a. En rd-131655 se usan las mismas texturas RubyDung que en rd-132211.',
+        a: 'Que su jar nunca se archivó. Se reconstruyen a partir del código de c0.0.11a y de lo que documenta la Minecraft Wiki para cada una, con las texturas y la fuente de la 0.0.11a cuando no hay un jar propio. rd-131655 usa las mismas texturas RubyDung que rd-132211.',
       },
       {
         q: '¿Funciona en Linux o macOS?',
@@ -240,7 +239,7 @@ export const es = {
   },
   footer: {
     blurb:
-      'Launcher y port a Rust de las primeras builds de Minecraft: seis pre-clásicas, las cuatro Classic privadas y las cinco primeras Classic públicas.',
+      'Launcher y port a Rust de las primeras builds de Minecraft, de la Cave game tech test a las survival test.',
     columns: [
       {
         title: 'Proyecto',

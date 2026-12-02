@@ -2,9 +2,14 @@ import { Container } from '../components/Container'
 import { Reveal } from '../components/Reveal'
 import { SectionHeading } from '../components/SectionHeading'
 import { useT } from '../i18n'
+import { buildVars } from '../lib/builds'
+import { fill } from '../lib/fill'
+import { useBuilds } from '../lib/useBuilds'
 
 export function Steps() {
   const t = useT()
+  const builds = useBuilds()
+  const vars = buildVars(builds)
 
   return (
     <section id="how" className="scroll-mt-24 border-t border-line py-24 sm:py-32">
@@ -20,7 +25,9 @@ export function Steps() {
                 </span>
                 <div>
                   <h3 className="text-[17px] font-extrabold tracking-tight">{step.title}</h3>
-                  <p className="mt-2 max-w-xs text-[15px] leading-relaxed text-muted">{step.description}</p>
+                  <p className="mt-2 max-w-xs text-[15px] leading-relaxed text-muted">
+                    {fill(step.description, vars)}
+                  </p>
                 </div>
               </li>
             </Reveal>

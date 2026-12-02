@@ -37,7 +37,7 @@ export function Hero() {
             transition={{ duration: 0.6, ease }}
             className="depth relative inline-flex h-8 items-center gap-2 rounded-[10px] bg-white/[0.05] pl-2 pr-3 text-[13px] text-muted backdrop-blur transition-colors hover:text-fg"
           >
-            <Sparkles className="size-3.5 text-accent" />v{release.version} · {t.hero.badge}
+            <Sparkles className="size-3.5 text-accent" />v{release.version} · {fill(t.hero.badge, buildVars(builds))}
             <ArrowRight className="size-3.5" />
           </motion.a>
 

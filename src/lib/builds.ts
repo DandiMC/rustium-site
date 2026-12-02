@@ -57,7 +57,27 @@ export function displayBuild(id: string): string {
   return id.replace(/_SURVIVAL_TEST$/i, '')
 }
 
+/**
+ * The newest numbered build. The launcher's table is not sorted by version
+ * (0.25 sits after 0.27), so picking the last row named the wrong build in
+ * the copy.
+ */
+function newestBuild(builds: BuildEntry[]): BuildEntry | undefined {
+  let newest: BuildEntry | undefined
+  let highest = -1
+  for (const build of builds) {
+    const match = /^(\d+)\.(\d+)(?:\D|$)/.exec(build.id)
+    if (!match) continue
+    const version = Number(match[1]) * 1000 + Number(match[2])
+    if (version > highest) {
+      highest = version
+      newest = build
+    }
+  }
+  return newest ?? builds[builds.length - 1]
+}
+
 /** The {n} and {last} the copy leaves open for the build list. */
 export function buildVars(builds: BuildEntry[]): { n: number; last: string } {
-  return { n: builds.length, last: displayBuild(builds[builds.length - 1]?.id ?? '') }
+  return { n: builds.length, last: displayBuild(newestBuild(builds)?.id ?? '') }
 }
