@@ -39,6 +39,20 @@ export const es = {
   strip: {
     caption: '{n} builds en el selector, todas jugables hoy',
   },
+  why: {
+    eyebrow: 'Por qué Rustium',
+    title: 'El Minecraft original ya no te deja jugar a estas builds',
+    description:
+      'El launcher oficial solo sirve las versiones que Mojang mantiene. Las pre-clásicas y las Classic son de 2009: para abrirlas hay que encontrar su jar, instalar Java y arrancarlo a mano. Rustium las trae dentro.',
+    columns: { original: 'Minecraft original', rustium: 'Rustium' },
+    rows: [
+      { label: 'Estas builds', original: 'No salen en su launcher', rustium: '40 en un selector' },
+      { label: 'Java', original: 'Hay que instalarlo', rustium: 'No hace falta' },
+      { label: 'Cuenta', original: 'Sí', rustium: 'Ninguna' },
+      { label: 'Tus mundos', original: 'En el perfil del launcher', rustium: 'En la carpeta que elijas' },
+    ],
+    note: 'Con otras herramientas sí se abren los jars que encuentres, pero siguen pidiendo Java y una copia de cada versión. Dentro de Rustium no todo es 1:1: las seis pre-clásicas sí; las Classic reconstruidas y la 0.25 están en beta y el selector lo marca.',
+  },
   builds: {
     eyebrow: 'Las {n} builds',
     title: 'De la Cave game tech test a la {last}',

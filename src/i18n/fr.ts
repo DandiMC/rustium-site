@@ -38,6 +38,20 @@ export const fr: Dict = {
   strip: {
     caption: '{n} builds dans le sélecteur, toutes jouables aujourd’hui',
   },
+  why: {
+    eyebrow: 'Pourquoi Rustium',
+    title: 'Le Minecraft original ne te laisse plus jouer à ces versions',
+    description:
+      'Le launcher officiel ne sert que les versions que Mojang maintient. Les pre-classic et les Classic datent de 2009 : pour en ouvrir une, il faut trouver son jar, installer Java et le lancer à la main. Rustium les embarque.',
+    columns: { original: 'Minecraft original', rustium: 'Rustium' },
+    rows: [
+      { label: 'Ces versions', original: 'Absentes de son launcher', rustium: '40 dans un sélecteur' },
+      { label: 'Java', original: 'À installer', rustium: 'Pas nécessaire' },
+      { label: 'Compte', original: 'Oui', rustium: 'Aucun' },
+      { label: 'Tes mondes', original: 'Dans le profil du launcher', rustium: 'Dans le dossier que tu choisis' },
+    ],
+    note: 'D’autres outils ouvrent les jars que tu trouves, mais il faut toujours Java et une copie de chaque version. Dans Rustium, tout n’est pas 1:1 : les six pre-classic le sont ; les Classic reconstruites et la 0.25 sont en bêta, et le sélecteur l’indique.',
+  },
   builds: {
     eyebrow: 'Les {n} builds',
     title: 'De la Cave game tech test à {last}',

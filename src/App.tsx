@@ -9,6 +9,7 @@ import { Metrics } from './sections/Metrics'
 import { Nav } from './sections/Nav'
 import { Showcase } from './sections/Showcase'
 import { Steps } from './sections/Steps'
+import { Why } from './sections/Why'
 
 // The page is a stack of independent sections; copy for each lives in
 // src/i18n (one dictionary per language, same keys).
@@ -19,6 +20,7 @@ export function App() {
       <main>
         <Hero />
         <BuildStrip />
+        <Why />
         <Features />
         <Steps />
         <Showcase />
