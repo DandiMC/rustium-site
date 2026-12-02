@@ -9,26 +9,29 @@ export function Footer() {
   return (
     <footer className="pb-10 pt-20">
       <Container>
-        <div className="grid gap-12 md:grid-cols-[1.4fr_repeat(4,1fr)]">
+        <div className="grid gap-10 md:grid-cols-[1.4fr_repeat(4,1fr)] md:gap-12">
           <div>
             <Logo />
             <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-muted">{t.footer.blurb}</p>
             <LanguagePicker className="mt-5" />
           </div>
-          {t.footer.columns.map((col) => (
-            <div key={col.title}>
-              <p className="text-[13px] font-bold text-fg">{col.title}</p>
-              <ul className="mt-4 flex flex-col gap-2.5">
-                {col.links.map((link) => (
-                  <li key={link.label}>
-                    <a href={link.href} className="text-[14px] text-muted transition-colors hover:text-fg">
-                      {link.label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+          {/* Two link columns on phones; on md the wrapper dissolves so each column is a grid item again. */}
+          <div className="grid grid-cols-2 gap-x-5 gap-y-8 sm:gap-x-6 md:contents">
+            {t.footer.columns.map((col) => (
+              <div key={col.title}>
+                <p className="text-[13px] font-bold text-fg">{col.title}</p>
+                <ul className="mt-4 flex flex-col gap-2.5">
+                  {col.links.map((link) => (
+                    <li key={link.label}>
+                      <a href={link.href} className="text-[14px] text-muted transition-colors hover:text-fg">
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
         </div>
         <div className="mt-16 flex flex-col-reverse items-start justify-between gap-4 border-t border-line pt-6 sm:flex-row sm:items-center">
           <p className="text-[13px] text-faint">{t.footer.legal}</p>
